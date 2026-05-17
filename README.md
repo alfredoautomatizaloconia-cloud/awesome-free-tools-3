@@ -32,6 +32,10 @@
 - [Age Calculator](https://go-calc.com/tools/age-calculator/) — Exact age in years, months, days
 - [Date Calculator](https://go-calc.com/tools/date-calculator/) — Days between dates
 
+**[TinyTools Calculator](https://tinytools-smoky.vercel.app/)** — Free, no-signup calculators in the browser.
+
+- [AI Cost Calculator](https://tinytools-smoky.vercel.app/ai-cost-calculator) — Estimate API spend across GPT-4o, Claude, Gemini & other LLMs
+
 ## Generators
 
 **[GenKit](https://gen-kit.com/)** — Free online generators for passwords, UUIDs, hashes, colors, and more.
@@ -42,6 +46,13 @@
 - [Color Palette](https://gen-kit.com/tools/color-palette/) — Color scheme generator
 - [Lorem Ipsum](https://gen-kit.com/tools/lorem-ipsum/) — Placeholder text
 - [QR Code Generator](https://gen-kit.com/tools/qr-code-generator/) — Create QR codes
+
+**[TinyTools](https://tinytools-smoky.vercel.app/)** — Free, browser-based single-purpose generators. Open source, no signup.
+
+- [Domain Name Generator](https://tinytools-smoky.vercel.app/domain-name-generator) — AI brandable domain ideas
+- [OG Image Generator](https://tinytools-smoky.vercel.app/og-image-generator) — Open Graph social preview images
+- [Favicon Generator](https://tinytools-smoky.vercel.app/favicon-generator) — Multi-size favicon pack from text, emoji, or image
+- [Color Palette Generator](https://tinytools-smoky.vercel.app/color-palette-generator) — Harmonious palettes for design & branding
 
 ## Developer Tools
 
@@ -72,6 +83,12 @@
 - [Keyword Suggestion](https://seo-io.com/tools/keyword-suggestion/) — Keyword research
 - [Open Graph Checker](https://seo-io.com/tools/open-graph-checker/) — Preview OG tags
 
+**[TinyTools SEO](https://tinytools-smoky.vercel.app/)** — Free browser-based SEO & AI-Act tooling, no signup.
+
+- [SEO Meta Tag Generator](https://tinytools-smoky.vercel.app/seo-meta-tag-generator) — Complete meta tag sets with live preview
+- [AI Robots.txt Generator](https://tinytools-smoky.vercel.app/ai-robots-txt-generator) — Robots.txt with AI/LLM crawler directives (GPTBot, ClaudeBot, etc.)
+- [AI Content Disclosure Generator](https://tinytools-smoky.vercel.app/ai-content-disclosure-generator) — EU AI Act compliant disclosure snippets
+
 ## Text Tools
 
 **[TxtTool](https://txt-tool.com/)** — Free online text manipulation tools.
@@ -89,6 +106,10 @@
 - [Image Compressor](https://img-kit.com/tools/image-compressor/) — Compress images
 - [Image Converter](https://img-kit.com/tools/image-converter/) — Convert image formats
 - [Color Picker](https://img-kit.com/tools/color-picker/) — Pick colors from images
+
+**[TinyTools Image](https://tinytools-smoky.vercel.app/)** — Local, browser-based AI image utilities.
+
+- [AI Background Remover](https://tinytools-smoky.vercel.app/ai-background-remover) — Runs locally — images never leave your browser
 
 ## PDF Tools
 
